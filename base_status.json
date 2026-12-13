@@ -9,7 +9,17 @@
       "baixado_em": "2026-11-23T09:10:15-03:00",
       "etag": "",
       "last_modified": ""
+    },
+    "4-Perguntas&Respostas3_MEI.pdf": {
+      "titulo": "Perguntas e Respostas MEI e Simei (Receita Federal / Comitê Gestor do Simples Nacional)",
+      "url": "https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/PerguntaoMEI.pdf",
+      "sha256": "1077686dd7a1332283a765f815e4b0e2db8f4ecc788a3ce386f50811a50aa757",
+      "paginas": 24,
+      "bytes": 472496,
+      "baixado_em": "2026-12-12T22:10:16-03:00",
+      "etag": "\"19fef27148b9db1:0\"",
+      "last_modified": "Tue, 29 Apr 2025 20:51:13 GMT"
     }
   },
-  "atualizado_em": "2026-11-23T09:10:15-03:00"
+  "atualizado_em": "2026-12-12T22:16:47-03:00"
 }
